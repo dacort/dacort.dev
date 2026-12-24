@@ -1,6 +1,6 @@
 # dacort.dev
 
-Personal site for [dacort.xyz](https://dacort.xyz), built with [Hugo](https://gohugo.io/) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme.
+Personal site for [dacort.dev](https://dacort.dev), built with [Hugo](https://gohugo.io/) and the [PaperMod](https://github.com/adityatelange/hugo-PaperMod) theme.
 
 ## Local Development
 
